@@ -1,0 +1,116 @@
+.payslip {
+  position: relative;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  padding: 28px 28px 20px;
+  box-shadow: 0 1px 0 var(--line), 0 12px 32px -20px rgba(20, 33, 61, 0.35);
+}
+
+.payslip__header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.payslip__eyebrow {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+}
+
+.payslip__regime {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink);
+  background: var(--accent-soft);
+  border: 1px solid var(--accent);
+  padding: 3px 8px;
+  border-radius: 2px;
+}
+
+.payslip__body {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.payslip-line {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.payslip-line--indent .payslip-line__label {
+  color: var(--ink-soft);
+  font-size: 14px;
+}
+
+.payslip-line__label {
+  font-size: 15px;
+}
+
+.payslip-line__value {
+  font-size: 15px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.payslip-line:first-child .payslip-line__value,
+.payslip-line:last-child .payslip-line__value {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.tone--positive {
+  color: var(--positive);
+}
+
+.tone--negative {
+  color: var(--negative);
+}
+
+.payslip__divider {
+  height: 1px;
+  background: var(--line-soft);
+  margin: 2px 0;
+}
+
+.payslip__divider--dashed {
+  height: 0;
+  border-top: 1px dashed var(--line);
+  background: none;
+  margin-top: 8px;
+}
+
+.payslip__note {
+  margin: 16px 0 0;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--ink-soft);
+  background: var(--positive-soft);
+  border-left: 2px solid var(--positive);
+  padding: 8px 12px;
+  border-radius: 2px;
+}
+
+.payslip__perforation {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+  padding: 0 2px;
+}
+
+.payslip__perforation span {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--paper);
+  border: 1px solid var(--line);
+}
