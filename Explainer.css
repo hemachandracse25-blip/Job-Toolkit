@@ -1,0 +1,51 @@
+.explainer {
+  max-width: 720px;
+  margin: 64px auto 0;
+  padding: 0 24px;
+}
+
+.explainer__title {
+  font-size: clamp(22px, 3vw, 28px);
+  color: var(--ink);
+  margin-bottom: 12px;
+}
+
+.explainer__intro {
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--ink-soft);
+  max-width: 60ch;
+  margin-bottom: 32px;
+}
+
+.explainer__list {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.explainer__item {
+  padding: 20px 0;
+  border-top: 1px solid var(--line-soft);
+}
+
+.explainer__item:last-child {
+  border-bottom: 1px solid var(--line-soft);
+}
+
+.explainer__term {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  letter-spacing: 0.02em;
+  color: var(--accent);
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.explainer__body {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--ink);
+  max-width: 62ch;
+}
